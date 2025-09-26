@@ -1,0 +1,17 @@
+# Ignore Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore venv
+.venv/
+
+# Ignore SQLite DB
+db.sqlite3
+
+# Ignore VS Code settings
+.vscode/
+
+# Ignore logs
+*.log
